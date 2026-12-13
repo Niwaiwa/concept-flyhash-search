@@ -1,0 +1,9 @@
+SudachiPy==0.7.0
+sudachidict-core==20261015
+numpy==2.5.5
+rank-bm25==0.2.2
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+huggingface_hub==2.7.0
+torch==2.15.0
