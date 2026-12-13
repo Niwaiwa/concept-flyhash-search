@@ -15,7 +15,7 @@
 python3 -m venv .venv
 .venv/bin/pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 .venv/bin/pip install -r requirements.txt
-./scripts/fetch_data.sh                 # 同義語辞書と評価用リポジトリを external/ に取得
+bash scripts/fetch_data.sh                 # 同義語辞書と評価用リポジトリを external/ に取得
 .venv/bin/python scripts/m0.py          # 語単位の確認 → results/m0_results.json
 .venv/bin/python scripts/eval.py        # 検索の比較 → results/results_m3.json
 ```
